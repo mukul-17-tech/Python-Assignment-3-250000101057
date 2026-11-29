@@ -1,0 +1,5 @@
+print("Hello\nMukul")
+print("Name:\tMukul")
+print("Backslash: \\")
+print("Single quote: \'")
+print("Double quote: \"")

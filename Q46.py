@@ -1,0 +1,5 @@
+t = (10, 20, 30, 40, 50)
+print("First:", t[0])
+print("Third:", t[2])
+print("Last:", t[-1])
+print("Second last:", t[-2])
